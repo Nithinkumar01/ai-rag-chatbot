@@ -1,0 +1,12 @@
+fastapi
+uvicorn[standard]
+python-multipart
+
+psycopg2-binary
+sqlalchemy
+pydantic
+redis
+
+chromadb
+pypdf
+sentence-transformers
